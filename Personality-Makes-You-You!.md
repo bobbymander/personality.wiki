@@ -2,4 +2,12 @@
 
 In this project we looked at personality survey data from Kaggle.  Fifty questions were posted to over 1 million respondents from all over the world.  We look at this data and what it can tell us about people and if we can predict anything about them.
 
-The first question we 
+First we looked to predict a person's country of origin based on the survey answers.  Does culture strongly define your personality so we can do such a prediction?  After loading and cleaning the data and converting the countries to categories, we found we could only predict up to 54% accuracy, not very good.  We tried various classification models including logistic regression, K nearest neighbors, and decision tree but 54% was the highest we could get.  This shows how unique you truly are!
+
+Next we looked to see if personalities of one type had any predictive ability for the amount of time taken on the survey.  Were personalities of one kind slow while others were fast?  This time we used a linear regression after combining the times for the start, middle, and end of the survey.  We found that there was no predictive ability at all based on the shockingly low r2 score.
+
+Next we looked at the grouping of questions on the survey and whether the groups had strong correlation within the group.  After looking at the heatmap pattern we clearly saw this strong correlation within the group (box pattern along diagonal).  The checkerboard pattern in the box signifying strong positive and negative correlation was because some of the questions were phrased to be opposite to one another along that personality dimension.  For example "I am the life of the party." and "I don't talk a lot." are survey questions in the same group.
+
+Next we tried to predict a person's country but this time we only used the top 20 correlated survey answers.  With logistic regression again we found no difference in prediction accuracy, reaching only 54% again.
+
+In the end we enjoyed seeing how unique personality is because personality makes you you!
