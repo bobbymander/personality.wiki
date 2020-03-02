@@ -7,6 +7,7 @@ In this project we looked at personality survey data from Kaggle.  Fifty questio
     4.  Can we predict the person's country more accurately if we ignore some survey answers?
 
 ## Question 1
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcT7v-21nSl_vigbqU2YiSfR9olEHf3vfaDrqdDvCGHi-LCeKvVv)
 First we looked to predict a person's country of origin based on the survey answers.  Does culture strongly define your personality so we can do such a prediction?  After loading and cleaning the data and converting the countries to categories, we found we could only predict up to 54% accuracy, not very good.  We tried various classification models including logistic regression, K nearest neighbors, and decision tree but 54% was the highest we could get.  This shows how unique you truly are!
 
 ## Question 2
