@@ -12,7 +12,7 @@ In this project we looked at personality survey data from Kaggle.  Fifty questio
 First we looked to predict a person's country of origin based on the survey answers.  Does culture strongly define your personality so we can do such a prediction?  After loading and cleaning the data and converting the countries to categories, we found we could only predict up to 54% accuracy, not very good.  We tried various classification models including logistic regression, K nearest neighbors, and decision tree but 54% was the highest we could get.  This shows how unique you truly are!
 
 ## Question 2
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fblog.hubspot.com%2Fhubfs%2FCustomer-Satisfaction-Survey-2.jpg&imgrefurl=https%3A%2F%2Fblog.hubspot.com%2Fservice%2Fcustomer-satisfaction-survey-examples&tbnid=7K1zCWfIqftQlM&vet=12ahUKEwjZroWfofznAhUFZK0KHe4OAv8QMygDegUIARDWAQ..i&docid=2hcGWp-wiWbLmM&w=598&h=398&q=taking%20survey&ved=2ahUKEwjZroWfofznAhUFZK0KHe4OAv8QMygDegUIARDWAQ)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSnXs2uXndJhcDk8svlIjGc7IrV3LLNr1U9PCMuWyHCkJHVJP_M)
 
 Next we looked to see if personalities of one type had any predictive ability for the amount of time taken on the survey.  Were personalities of one kind slow while others were fast?  This time we used a linear regression after combining the times for the start, middle, and end of the survey.  We found that there was no predictive ability at all based on the shockingly low r2 score.
 
