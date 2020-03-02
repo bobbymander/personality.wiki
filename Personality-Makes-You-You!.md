@@ -22,6 +22,8 @@ Next we looked to see if personalities of one type had any predictive ability fo
 Next we looked at the grouping of questions on the survey and whether the groups had strong correlation within the group.  After looking at the heatmap pattern we clearly saw this strong correlation within the group (box pattern along diagonal).  The checkerboard pattern in the box signifying strong positive and negative correlation was because some of the questions were phrased to be opposite to one another along that personality dimension.  For example "I am the life of the party." and "I don't talk a lot." are survey questions in the same group.
 
 ## Question 4
+![](https://github.com/bobbymander/personality/blob/master/barchart.PNG)
+
 Next we tried to predict a person's country but this time we only used the top 20 correlated survey answers.  With logistic regression again we found no difference in prediction accuracy, reaching only 54% again.
 
 The results of our analysis were not entirely surprising.  Personality characteristics are quite varied across all the respondents and we saw that based on our prediction results.  In the end we enjoyed seeing how unique personality is because personality makes you you!
